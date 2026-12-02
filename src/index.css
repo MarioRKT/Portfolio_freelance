@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dracula --default;
+}
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Défilement fluide quand on clique sur un menu */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Laisse la place de la navbar fixe au-dessus du titre de chaque section */
+section[id] {
+  scroll-margin-top: 4rem;
+}
