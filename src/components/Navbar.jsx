@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { navigation } from "../data/navigation";
-import { profile } from "../data/profile";
+import Logo from "./Logo";
 
 // Style d'un lien selon qu'il est actif (couleur accent de Dracula)
 // Le "!" force la priorité sur le style par défaut de menu-active dans DaisyUI
@@ -9,7 +9,6 @@ const linkClass = (isActive) =>
 
 export default function Navbar() {
   const [active, setActive] = useState("accueil");
-  const [first, ...rest] = profile.brand.split("-");
 
   // Met à jour le menu actif selon la section visible pendant le défilement.
   // Toutes les sections sont observées, même celles sans lien (comme "methode") :
@@ -65,9 +64,8 @@ export default function Navbar() {
             </ul>
           </div>
 
-          <a href="#accueil" onClick={() => handleClick("accueil")} className="btn btn-ghost text-xl font-bold tracking-wide">
-            <span className="text-accent">{first}</span>
-            <span>-{rest.join("-")}</span>
+          <a href="#accueil" onClick={() => handleClick("accueil")} className="btn btn-ghost px-2" aria-label="MARIO DEV, retour à l'accueil">
+            <Logo size={34} />
           </a>
         </div>
 

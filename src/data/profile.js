@@ -12,4 +12,4 @@ export const profile = {
 };
 
 // Technologies mises en avant sur la page d'accueil
-export const stack = ["React.js", "Laravel", "Symfony", "Magento 2", "Tailwind CSS", "MySQL"];
+export const stack = ["Laravel", "Symfony", "Magento 2", "React.js", "MySQL"];
