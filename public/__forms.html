@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Formulaires Netlify</title>
+</head>
+<body>
+  <!--
+    Ce fichier sert uniquement à Netlify : au déploiement, il détecte ce formulaire
+    et active la réception des messages. Les noms des champs doivent rester
+    identiques à ceux du formulaire de src/pages/Contact.jsx.
+  -->
+  <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="text" name="bot-field" />
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="text" name="projectType" />
+    <textarea name="message"></textarea>
+  </form>
+</body>
+</html>

@@ -1,15 +1,22 @@
-// Tes informations personnelles : c'est le seul endroit à modifier
+// Tes informations générales.
+// Les moyens de contact (e-mail, WhatsApp, GitHub, LinkedIn) sont dans data/contacts.js
 export const profile = {
   name: "Mario",
   brand: "MARIO-DEV",
   role: "Développeur web full-stack freelance",
   photo: "/images/pdp.png",
-  email: "ton.email@exemple.com",
-  linkedin: "https://www.linkedin.com/in/ton-profil",
-  github: "https://github.com/ton-compte",
   timezone: "UTC+3",
   responseTime: "24 heures",
 };
 
-// Technologies mises en avant sur la page d'accueil
+// Technologies affichées dans la section À propos
 export const stack = ["Laravel", "Symfony", "Magento 2", "React.js", "MySQL"];
+
+// Types de projets proposés dans le formulaire de contact
+export const projectTypes = [
+  "Site vitrine",
+  "Application web",
+  "Boutique e-commerce",
+  "Maintenance ou amélioration",
+  "Autre",
+];
