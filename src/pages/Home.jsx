@@ -79,32 +79,6 @@ export default function Home() {
             </a>
 
           </div>
-
-          {/* Technologies */}
-          <div className="mt-10">
-            <p className="text-sm text-base-content/50 mb-3">
-              Technologies utilisées
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {[
-                "PHP",
-                "Symfony",
-                "Laravel",
-                "Magento 2",
-                "React.js",
-                "Tailwind CSS"
-              ].map((tech) => (
-                <span
-                  key={tech}
-                  className="badge badge-ghost py-3"
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
-          </div>
-
         </div>
 
         {/* Photo de profil */}

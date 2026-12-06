@@ -11,9 +11,9 @@ const infos = [
 // Section de contact (id="contact")
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 bg-base-200">
+    <section id="contact" className="py-24">
       <div className="max-w-4xl mx-auto px-4">
-        <div className="card bg-base-100 shadow-xl border border-accent/30">
+        <div className="card bg-base-200 shadow-xl border border-accent/30">
           <div className="card-body items-center text-center p-8 md:p-14">
             <span className="text-accent font-semibold uppercase tracking-widest text-sm">Contact</span>
             <h2 className="text-3xl md:text-4xl font-bold mt-3">Vous avez un projet en tête ?</h2>

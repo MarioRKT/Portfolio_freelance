@@ -11,7 +11,9 @@ export default function Navbar() {
   const [active, setActive] = useState("accueil");
   const [first, ...rest] = profile.brand.split("-");
 
-  // Met à jour le menu actif selon la section visible pendant le défilement
+  // Met à jour le menu actif selon la section visible pendant le défilement.
+  // Toutes les sections sont observées, même celles sans lien (comme "methode") :
+  // quand on les traverse, aucun menu n'est actif, ce qui évite d'en surligner un mauvais.
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -22,10 +24,7 @@ export default function Navbar() {
       { rootMargin: "-45% 0px -50% 0px" }
     );
 
-    navigation.forEach(({ id }) => {
-      const section = document.getElementById(id);
-      if (section) observer.observe(section);
-    });
+    document.querySelectorAll("main section[id]").forEach((section) => observer.observe(section));
 
     return () => observer.disconnect();
   }, []);
