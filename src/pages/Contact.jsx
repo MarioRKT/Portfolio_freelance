@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { CheckCircle2, Clock, Globe2, MessageCircle, Send, TriangleAlert } from "lucide-react";
+import { CheckCircle2, MessageCircle, Send, TriangleAlert } from "lucide-react";
 import { profile, projectTypes } from "../data/profile";
 import { activeContacts, whatsappNumber } from "../data/contacts";
 
@@ -80,6 +80,7 @@ export default function Contact() {
               </li>
             ))}
           </ul>
+
         </div>
 
         {/* Colonne droite : formulaire */}
@@ -147,8 +148,9 @@ export default function Contact() {
                 </div>
               )}
 
+              {/* Mobile : boutons empilés en pleine largeur. À partir de sm : côte à côte, même largeur */}
               <div className="flex flex-col sm:flex-row gap-3 mt-2">
-                <button type="submit" disabled={status === "sending"} className="btn btn-accent flex-1">
+                <button type="submit" disabled={status === "sending"} className="btn btn-accent h-12 w-full sm:w-auto sm:flex-1">
                   {status === "sending" ? (
                     <span className="loading loading-spinner loading-sm"></span>
                   ) : (
@@ -156,7 +158,7 @@ export default function Contact() {
                   )}
                   Envoyer par e-mail
                 </button>
-                <button type="button" onClick={sendOnWhatsapp} className="btn btn-outline flex-1">
+                <button type="button" onClick={sendOnWhatsapp} className="btn btn-outline h-12 w-full sm:w-auto sm:flex-1">
                   <MessageCircle size={18} />
                   Envoyer sur WhatsApp
                 </button>

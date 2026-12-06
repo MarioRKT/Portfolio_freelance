@@ -6,6 +6,5 @@ export const navigation = [
   { id: "services", label: "Services" },
   { id: "projets", label: "Projets" },
   { id: "a-propos", label: "À propos" },
-  { id: "faq", label: "FAQ" },
-  { id: "contact", label: "Contact" },
+  { id: "faq", label: "FAQ" }
 ];
